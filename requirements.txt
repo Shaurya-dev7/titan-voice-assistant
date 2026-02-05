@@ -1,0 +1,10 @@
+SpeechRecognition
+pyttsx3
+pyaudio
+customtkinter
+Pillow
+pystray
+pycaw>=20230407
+screen-brightness-control>=0.22.0
+psutil>=5.9.0
+comtypes>=1.2.0
