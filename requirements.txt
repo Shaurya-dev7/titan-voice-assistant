@@ -8,3 +8,8 @@ pycaw>=20230407
 screen-brightness-control>=0.22.0
 psutil>=5.9.0
 comtypes>=1.2.0
+spacy>=3.7.0
+rapidfuzz>=3.6.0
+pyautogui
+vosk
+sounddevice
